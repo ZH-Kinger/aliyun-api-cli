@@ -1,0 +1,854 @@
+{
+  "dsw": {
+    "url": "https://help.aliyun.com/zh/pai/developer-reference/api-pai-dsw-2022-01-01-overview",
+    "product": "pai-dsw/2022-01-01",
+    "sections": [
+      {
+        "section": "实例",
+        "apis": [
+          {
+            "api": "CreateInstance",
+            "title": "创建实例",
+            "desc": "调用 CreateInstance 创建一个 DSW 实例。"
+          },
+          {
+            "api": "DeleteInstance",
+            "title": "删除实例",
+            "desc": "删除指定 DSW 实例。"
+          },
+          {
+            "api": "UpdateInstance",
+            "title": "更新实例",
+            "desc": "更新 DSW 实例的属性。"
+          },
+          {
+            "api": "StartInstance",
+            "title": "启动实例",
+            "desc": "启动 DSW 实例。"
+          },
+          {
+            "api": "StopInstance",
+            "title": "停止实例",
+            "desc": "调用 StopInstance，停止 DSW 实例。"
+          },
+          {
+            "api": "GetInstance",
+            "title": "查询实例详情",
+            "desc": "查询 DSW 实例详情。"
+          },
+          {
+            "api": "ListInstances",
+            "title": "查询实例列表",
+            "desc": "查询 DSW 实例列表。"
+          },
+          {
+            "api": "GetInstanceEvents",
+            "title": "获取实例的事件列表",
+            "desc": "获取 DSW 实例的系统事件。"
+          },
+          {
+            "api": "UpdateInstanceLabels",
+            "title": "更新实例的标签",
+            "desc": "更新 DSW 实例的标签，假如标签不存在则新增，假如标签存在则修改。"
+          },
+          {
+            "api": "DeleteInstanceLabels",
+            "title": "删除实例标签",
+            "desc": "删除 DSW 实例的标签。"
+          },
+          {
+            "api": "DeleteInstances",
+            "title": "��量删除实例",
+            "desc": "批量删除实例"
+          },
+          {
+            "api": "StopInstances",
+            "title": "批量停止实例",
+            "desc": "批量停止实例"
+          }
+        ]
+      },
+      {
+        "section": "生命周期",
+        "apis": [
+          {
+            "api": "GetLifecycle",
+            "title": "获取实例生命周期",
+            "desc": "获取实例的生命周期。"
+          }
+        ]
+      },
+      {
+        "section": "资源监控",
+        "apis": [
+          {
+            "api": "GetInstanceMetrics",
+            "title": "获取实例指标",
+            "desc": "获取实例运行的资源指标。"
+          }
+        ]
+      },
+      {
+        "section": "实例快照",
+        "apis": [
+          {
+            "api": "CreateInstanceSnapshot",
+            "title": "创建实例快照",
+            "desc": "创建实例快照。"
+          },
+          {
+            "api": "DeleteInstanceSnapshot",
+            "title": "删除实例快照",
+            "desc": "删除实例快照。"
+          },
+          {
+            "api": "GetInstanceSnapshot",
+            "title": "获取实例快照",
+            "desc": "调用 GetInstanceSnapshot，获取用户实例快照。"
+          },
+          {
+            "api": "ListInstanceSnapshot",
+            "title": "查询实例快照列表",
+            "desc": "查询实例快照列表。"
+          }
+        ]
+      },
+      {
+        "section": "统计",
+        "apis": [
+          {
+            "api": "GetResourceGroupStatistics",
+            "title": "获取资源组统计信息",
+            "desc": "资源组是特定用户。在使用 PAI 产品前，预先购买的一组机器资源；这些机器资源专属于此客户，不会被其他客户分享。用户后续的 PAI 计算任务，或算法开发环境，将运行在这组机器上。此功能用于统计在指定资源组上，运行的 DSW 实例（算法开发环境）的当前和历史运行状态（成功，失败，停止等等），以帮助用户了解在资源组内运行任务的历史状态，更有效率的利用资源组内的机器资源。"
+          },
+          {
+            "api": "ListInstanceStatistics",
+            "title": "获取实例统计信息",
+            "desc": "获取实例统计信息。"
+          }
+        ]
+      },
+      {
+        "section": "实例定时自动关机",
+        "apis": [
+          {
+            "api": "CreateInstanceShutdownTimer",
+            "title": "创建实例定时关机任务",
+            "desc": "调用 CreateInstanceShutdownTimer，创建实例定时关机任务。"
+          },
+          {
+            "api": "DeleteInstanceShutdownTimer",
+            "title": "删除实例定时关机任务",
+            "desc": "删除实例定时关机任务。"
+          },
+          {
+            "api": "GetInstanceShutdownTimer",
+            "title": "获取实例定时关机任务详情",
+            "desc": "获取实例定时关机任务详情。"
+          }
+        ]
+      },
+      {
+        "section": "闲置实例自动关机",
+        "apis": [
+          {
+            "api": "CreateIdleInstanceCuller",
+            "title": "创建闲置实例自动关机策略",
+            "desc": "创建指定实例的自动关机策略，满足条件时将自动停止 DSW 实例。一个 DSW 实例只支持创建一个闲置自动关机策略，如果指定实例已设定过闲置自动关机策略，请先���用 DeleteIdleInstanceCuller 将其删除。"
+          },
+          {
+            "api": "DeleteIdleInstanceCuller",
+            "title": "删除实例闲置关机策略",
+            "desc": "删除实例闲置关机策略。"
+          },
+          {
+            "api": "GetIdleInstanceCuller",
+            "title": "获取闲置实例自动关机策略",
+            "desc": "获取指定实例的闲置自动关机策略。"
+          }
+        ]
+      },
+      {
+        "section": "ECS 规格",
+        "apis": [
+          {
+            "api": "ListEcsSpecs",
+            "title": "获取 ECS 规格列表",
+            "desc": "获取 ECS 规格列表。"
+          }
+        ]
+      },
+      {
+        "section": "用户配置",
+        "apis": [
+          {
+            "api": "GetUserConfig",
+            "title": "查询用户信息",
+            "desc": "调用 GetUserConfig，查询用户信息。"
+          }
+        ]
+      },
+      {
+        "section": "其他",
+        "apis": [
+          {
+            "api": "CreateDiagnosis",
+            "title": "诊断实例问题",
+            "desc": "诊断实例问题"
+          },
+          {
+            "api": "GetToken",
+            "title": "获取实例临时鉴权信息",
+            "desc": "获取指定 DSW 实例的临时鉴权信息。"
+          },
+          {
+            "api": "GetMetrics",
+            "title": "获取指标",
+            "desc": "获取实例的 Metrics 指标。"
+          },
+          {
+            "api": "GetUserCommand",
+            "title": "获取用户自定义命令",
+            "desc": "获取用户自定义命令。"
+          },
+          {
+            "api": "ListSystemLogs",
+            "title": "获取系统日志",
+            "desc": "获取系统日志（待下线，请不要使用）"
+          },
+          {
+            "api": "CreateSanityCheckTask",
+            "title": "CreateSanityCheckTask",
+            "desc": "用于为指定的 DSW 实例提交一个异步健康检查任务。调用时需提供检查类型（如 ssh）和实例 ID，系统将立即返回一个唯一的任务 ID（TaskID），表示任务已成功入队。该接口不阻塞等待检查结果，适用于需要快速响应的场景，后续可通过任务 ID 查询执行状态与详细结果。"
+          },
+          {
+            "api": "CreateTempFile",
+            "title": "创建临时文件",
+            "desc": "创建临时文件"
+          },
+          {
+            "api": "CreateTempFileTask",
+            "title": "创建临时文件任务",
+            "desc": "创建临时文件任务"
+          },
+          {
+            "api": "DeleteTempFile",
+            "title": "删除临时文件",
+            "desc": "删除临时文件"
+          },
+          {
+            "api": "DeleteTempFileTask",
+            "title": "删除临时文件任务",
+            "desc": "删除临时文件"
+          },
+          {
+            "api": "DeleteTempFileTasks",
+            "title": "批量删除临时文件任务",
+            "desc": "删除临时文件"
+          },
+          {
+            "api": "GetSanityCheckTask",
+            "title": "GetSanityCheckTask",
+            "desc": "用于查询指定健康检查任务的当前状态及结果。通过传入任务 ID 和检查类型，可获取任务的执行进度（如 Pending、Executing、Completed 或 Failed）、开始/结束时间、发现的问题列表（Issues）等信息。若请求时设置 verbose=true，还将返回每个检查项（checkpoint）的详细分析结果（CheckDetails），包括检查项名称、描述、结果及失败原因，便于精准定位问题。"
+          },
+          {
+            "api": "GetTempFile",
+            "title": "获取临时文件信息",
+            "desc": "获取临时文件详情"
+          },
+          {
+            "api": "GetTempFileTask",
+            "title": "获取临时文件任务信息",
+            "desc": "获取临时文件任务"
+          },
+          {
+            "api": "ListTempFiles",
+            "title": "列出临时文件信息",
+            "desc": "获取临时文件列表"
+          },
+          {
+            "api": "UpdateTempFile",
+            "title": "更新临时文件信息",
+            "desc": "更新临时文件"
+          },
+          {
+            "api": "UpdateTempFileTask",
+            "title": "更新临时文件任务信息",
+            "desc": "更新临时文件任务"
+          }
+        ]
+      }
+    ]
+  },
+  "eas": {
+    "url": "https://help.aliyun.com/zh/pai/developer-reference/api-eas-2021-07-01-overview",
+    "product": "eas/2021-07-01",
+    "sections": [
+      {
+        "section": "服务",
+        "apis": [
+          {
+            "api": "CreateService",
+            "title": "创建服务",
+            "desc": "创建 PAI-EAS 服务。"
+          },
+          {
+            "api": "CreateServiceAutoScaler",
+            "title": "开通服务自动扩缩容",
+            "desc": "开通服务自动扩缩容功能，为服务创建自动扩缩控制器。"
+          },
+          {
+            "api": "CreateServiceCronScaler",
+            "title": "开通服务定时扩缩容",
+            "desc": "开通服务定时扩缩容功能。"
+          },
+          {
+            "api": "CreateServiceMirror",
+            "title": "开通服务流量镜像",
+            "desc": "开���服务流量镜像功能，可以将一个服务接受到的请求镜像到另一个服务上。"
+          },
+          {
+            "api": "CreateAppService",
+            "title": "创建应用服务",
+            "desc": "介绍如何创建应用服务，获取大模型推理能力。"
+          },
+          {
+            "api": "CreateServiceInstanceToken",
+            "title": "获取连接服务实例的 URL",
+            "desc": "调用本接口可以获取登录到容器所需的 token 以及 websocket 地址。"
+          },
+          {
+            "api": "DescribeGroupEndpoints",
+            "title": "获取群组端点列表",
+            "desc": "获取群组端点列表。"
+          },
+          {
+            "api": "DescribeServiceEndpoints",
+            "title": "获取服务端点列表",
+            "desc": "获取服务端点列表。"
+          },
+          {
+            "api": "DescribeServiceSignedUrl",
+            "title": "获取服务免登录 Web 链接",
+            "desc": "获取服务免登录 Web 访问链接。"
+          },
+          {
+            "api": "CloneService",
+            "title": "复制服务",
+            "desc": "复制服务。"
+          },
+          {
+            "api": "DeleteService",
+            "title": "删除服务",
+            "desc": "删除指定的服务。"
+          },
+          {
+            "api": "DeleteServiceLabel",
+            "title": "删除服务标签",
+            "desc": "删除已有的服务标签。"
+          },
+          {
+            "api": "DeleteServiceAutoScaler",
+            "title": "关闭服务自动扩缩容",
+            "desc": "删除服务已有的弹性伸缩控制器，关闭自动弹性伸缩功能。"
+          },
+          {
+            "api": "DeleteServiceCronScaler",
+            "title": "关闭服务定时扩缩容",
+            "desc": "关闭服务定时扩缩容功能。"
+          },
+          {
+            "api": "DeleteServiceInstances",
+            "title": "重启服务实例",
+            "desc": "调用 DeleteServiceInstances 重启服务的指定实例。"
+          },
+          {
+            "api": "DeleteServiceMirror",
+            "title": "关闭服务流量镜像",
+            "desc": "关闭服务流量镜像功能。"
+          },
+          {
+            "api": "UpdateService",
+            "title": "更新服务",
+            "desc": "用于服务的模型或 Processor 更新。如果只更新 metadata.instance 字段，则用于服务扩缩容功能。"
+          },
+          {
+            "api": "UpdateServiceLabel",
+            "title": "更新服务标签",
+            "desc": "新增服务标签，或更新已有的服务标签。"
+          },
+          {
+            "api": "StartService",
+            "title": "启动服务",
+            "desc": "启动一个已停止状态的服务。"
+          },
+          {
+            "api": "StopService",
+            "title": "停止服务",
+            "desc": "停止一个运行中的服务。"
+          },
+          {
+            "api": "RestartService",
+            "title": "重启服务",
+            "desc": "重启服务。"
+          },
+          {
+            "api": "UpdateServiceAutoScaler",
+            "title": "更新服务自动扩缩容配置",
+            "desc": "修改服务已有的自动扩缩控制器配置。"
+          },
+          {
+            "api": "UpdateServiceCronScaler",
+            "title": "更新服务定时扩缩容配置",
+            "desc": "更新服务定时扩缩容配置信息。"
+          },
+          {
+            "api": "DevelopService",
+            "title": "开发服务",
+            "desc": "将容器服务转为开发模式，或退出开发模式。"
+          },
+          {
+            "api": "CommitService",
+            "title": "Commit 容器并发布",
+            "desc": "将自定义容器服务中 Worker0 容器提���为新镜像，并重新部署服务。"
+          },
+          {
+            "api": "UpdateServiceMirror",
+            "title": "更新服务流量镜像配置",
+            "desc": "更新服务流量镜像配置。"
+          },
+          {
+            "api": "UpdateServiceVersion",
+            "title": "切换服务版本",
+            "desc": "更新服务的当前版本，用于服务在历史版本的切换，可实现回滚功能。"
+          },
+          {
+            "api": "UpdateServiceSafetyLock",
+            "title": "更新服务安全锁",
+            "desc": "更新服务安全锁，可以一定程度上避免对服务的误操作。"
+          },
+          {
+            "api": "UpdateServiceInstance",
+            "title": "更新服务实例属性",
+            "desc": "更新服务实例属性，目前只支持隔离服务实例。"
+          },
+          {
+            "api": "UpdateAppService",
+            "title": "更新应用服务",
+            "desc": "更新应用服务。"
+          },
+          {
+            "api": "UpdateGroup",
+            "title": "更新服务组",
+            "desc": "更新服务组的部分字段。"
+          },
+          {
+            "api": "ReleaseService",
+            "title": "调整服务流量权重和流量状态",
+            "desc": "修复服务的流量状态和权重。"
+          },
+          {
+            "api": "DescribeService",
+            "title": "查询服务详情",
+            "desc": "获取指定服务的详细信息。"
+          },
+          {
+            "api": "DescribeServiceAutoScaler",
+            "title": "查看服务自动扩缩容信息",
+            "desc": "查看服务的自动扩缩配置详情。"
+          },
+          {
+            "api": "DescribeServiceCronScaler",
+            "title": "查看服务定时扩缩容信息",
+            "desc": "查看服务的定时扩缩容配置详情。"
+          },
+          {
+            "api": "DescribeServiceDiagnosis",
+            "title": "查看服务诊断详情",
+            "desc": "查看服务的诊断详情。"
+          },
+          {
+            "api": "DescribeServiceInstanceDiagnosis",
+            "title": "查看服务实例诊断详情",
+            "desc": "查看服务实例的诊断详情。"
+          },
+          {
+            "api": "DescribeServiceLog",
+            "title": "查看服务日志",
+            "desc": "获取指定服务的日志信息。"
+          },
+          {
+            "api": "DescribeServiceEvent",
+            "title": "查询服务事件",
+            "desc": "查询服务近期部署事件。"
+          },
+          {
+            "api": "DescribeServiceMirror",
+            "title": "查看服务流量镜像信息",
+            "desc": "查看指定服务的流量镜像配置详情。"
+          },
+          {
+            "api": "DescribeGroup",
+            "title": "查看服务群组详情",
+            "desc": "查看服务群组信息。"
+          },
+          {
+            "api": "DescribeSpotDiscountHistory",
+            "title": "查询抢占式实例历史价格",
+            "desc": "查询抢占式实例历史价格。关于抢占式实例，请参考高级配置：抢占型实例选择。"
+          },
+          {
+            "api": "ListServiceInstances",
+            "title": "查询服务实例列表",
+            "desc": "获取指定服务的实例列表。"
+          },
+          {
+            "api": "ListServiceVersions",
+            "title": "查询服务历史版本",
+            "desc": "查询服务历史版本。"
+          },
+          {
+            "api": "ListServiceContainers",
+            "title": "查询服务的容器列表",
+            "desc": "查询服务的容器列表。"
+          },
+          {
+            "api": "ListServices",
+            "title": "查询服务列表",
+            "desc": "列举服务。"
+          },
+          {
+            "api": "ListGroups",
+            "title": "查看服务组列表",
+            "desc": "列举已创建的服务群组。"
+          },
+          {
+            "api": "DescribeMachineSpec",
+            "title": "查询可用机器规格列表",
+            "desc": "查询可用机器规格列表"
+          }
+        ]
+      },
+      {
+        "section": "资源组",
+        "apis": [
+          {
+            "api": "UpdateVirtualResource",
+            "title": "更新虚拟资源组信息",
+            "desc": "更新虚拟资源组信息。"
+          },
+          {
+            "api": "ListVirtualResource",
+            "title": "查询虚拟资源组列表",
+            "desc": "获取当前用户的虚拟资源组列表。"
+          },
+          {
+            "api": "DescribeVirtualResource",
+            "title": "查看虚拟资源组详情",
+            "desc": "查看虚拟资源组详情。"
+          },
+          {
+            "api": "DeleteVirtualResource",
+            "title": "删除虚拟资源组",
+            "desc": "删除一个已有的虚拟资源组，仅当虚拟资源组中无服务任务的情况下才允许删除。"
+          },
+          {
+            "api": "CreateVirtualResource",
+            "title": "创建虚拟资源组",
+            "desc": "创建一个新的虚拟资源组。"
+          },
+          {
+            "api": "CreateResource",
+            "title": "创建资源组",
+            "desc": "创建一个新的资源组。"
+          },
+          {
+            "api": "CreateResourceInstances",
+            "title": "创建资源组机器",
+            "desc": "在专属资源组中创建新的机器实例。"
+          },
+          {
+            "api": "CreateResourceLog",
+            "title": "开通资源组日志投递",
+            "desc": "开通资源组 SLS 日志投递功能。"
+          },
+          {
+            "api": "DeleteResource",
+            "title": "删除资源组",
+            "desc": "删除一个已有的资源组，仅当资源组中无任务服务和资源实例的情况下才允许删除。"
+          },
+          {
+            "api": "DeleteResourceDLink",
+            "title": "关闭资源组 VPC 直连",
+            "desc": "关���专属资源组 VPC 直连功能。"
+          },
+          {
+            "api": "DeleteResourceInstances",
+            "title": "删除资源组机器实例",
+            "desc": "删除专属资源组中的机器实例，普通用户仅允许删除后付费实例。"
+          },
+          {
+            "api": "DeleteResourceLog",
+            "title": "关闭资源组日志投递",
+            "desc": "关闭专属资源组 SLS 日志投递功能。"
+          },
+          {
+            "api": "DeleteResourceInstanceLabel",
+            "title": "删除资源组机器实例标签",
+            "desc": "删除资源组实例标签"
+          },
+          {
+            "api": "MigrateResourceInstance",
+            "title": "资源组机器实例迁移",
+            "desc": "资源组机器迁移"
+          },
+          {
+            "api": "UpdateResourceInstanceLabel",
+            "title": "更新资源组机器实例标签",
+            "desc": "更新资源组实例标签。"
+          },
+          {
+            "api": "UpdateResource",
+            "title": "更新资源组信息",
+            "desc": "更新专属资源组信息。"
+          },
+          {
+            "api": "UpdateResourceDLink",
+            "title": "更新资源组 VPC 直连配置",
+            "desc": "更新指定专属资源组的 VPC 直连配置。"
+          },
+          {
+            "api": "UpdateResourceInstance",
+            "title": "更新资源组机器实例",
+            "desc": "更新专属资源组机器实例的调度��态。"
+          },
+          {
+            "api": "DescribeResource",
+            "title": "查看资源组详情",
+            "desc": "查看资源组详情。"
+          },
+          {
+            "api": "DescribeResourceDLink",
+            "title": "查看资源组 VPC 直连信息",
+            "desc": "查看专属资源组 VPC 直连配置详情。"
+          },
+          {
+            "api": "DescribeResourceLog",
+            "title": "查看资源组日志投递信息",
+            "desc": "查看专属资源组 SLS 日志投递配置详情。"
+          },
+          {
+            "api": "ListResourceInstances",
+            "title": "查询资源组机器列表",
+            "desc": "获取指定专属资源组中的机器实例列表。"
+          },
+          {
+            "api": "ListResourceInstanceWorker",
+            "title": "查询资源组工作实例列表",
+            "desc": "列举资源实例的服务 Worker 列表。"
+          },
+          {
+            "api": "ListResources",
+            "title": "查询资源组列表",
+            "desc": "获取当前用户的专属资源组列表。"
+          },
+          {
+            "api": "ListResourceServices",
+            "title": "查询资源组中的服务列表",
+            "desc": "列举专属资源组中已部署的服务列表。"
+          }
+        ]
+      },
+      {
+        "section": "压测任务",
+        "apis": [
+          {
+            "api": "CreateBenchmarkTask",
+            "title": "创建压测任务",
+            "desc": "调用 CreateBenchmarkTask，创建压测任务。"
+          },
+          {
+            "api": "DeleteBenchmarkTask",
+            "title": "删除压测任务",
+            "desc": "删除指定的压测任务。"
+          },
+          {
+            "api": "DescribeBenchmarkTask",
+            "title": "查看压测任务详情",
+            "desc": "查看指定压测任务的详细配置信息。"
+          },
+          {
+            "api": "DescribeBenchmarkTaskReport",
+            "title": "查看压测任务测试报告",
+            "desc": "查看指定压测任务的报告。"
+          },
+          {
+            "api": "ListBenchmarkTask",
+            "title": "查询压测任务列表",
+            "desc": "查看当前用户部署的所有压测任务。"
+          },
+          {
+            "api": "StartBenchmarkTask",
+            "title": "启动压测任务",
+            "desc": "启动指定的压测任务。"
+          },
+          {
+            "api": "StopBenchmarkTask",
+            "title": "停止压测任务",
+            "desc": "停止指定的压测任务。"
+          },
+          {
+            "api": "UpdateBenchmarkTask",
+            "title": "更新压测任务",
+            "desc": "更新指定的压测任务。"
+          }
+        ]
+      },
+      {
+        "section": "私有网关",
+        "apis": [
+          {
+            "api": "DeleteGatewayLabel",
+            "title": "删除网关标签",
+            "desc": "删除网关标签"
+          },
+          {
+            "api": "UpdateGatewayLabel",
+            "title": "更新网关标签",
+            "desc": "新增网关标签，或更新已有的网关标签"
+          },
+          {
+            "api": "DetachGatewayDomain",
+            "title": "解绑网关自定义域名",
+            "desc": "私有网关解绑自定义域名。"
+          },
+          {
+            "api": "AttachGatewayDomain",
+            "title": "绑定网关自定义域名",
+            "desc": "私有网关绑定自定义域名。"
+          },
+          {
+            "api": "ListGatewayDomains",
+            "title": "查询网关自定义域名列表",
+            "desc": "查询私有网关自定义域名列表。"
+          },
+          {
+            "api": "ListGateway",
+            "title": "查询私有网关���表",
+            "desc": "查询私有网关列表。"
+          },
+          {
+            "api": "ListAclPolicy",
+            "title": "查询网关访问权限列表",
+            "desc": "查看网关访问权限的列表。"
+          },
+          {
+            "api": "DeleteAclPolicy",
+            "title": "移除网关访问权限",
+            "desc": "删除网关的访问权限，删除的 IP 段不再具备访问网关的权限。"
+          },
+          {
+            "api": "CreateAclPolicy",
+            "title": "创建网关访问权限",
+            "desc": "创建私有网关的访问权限，添加权限的 IP 段可以访问网关。"
+          },
+          {
+            "api": "CreateGateway",
+            "title": "创建私有网关",
+            "desc": "创建网关。"
+          },
+          {
+            "api": "DescribeGateway",
+            "title": "查看私有网关详情",
+            "desc": "查看私有网关详情。"
+          },
+          {
+            "api": "UpdateGateway",
+            "title": "更新私有网关",
+            "desc": "更新私有网关。"
+          },
+          {
+            "api": "CreateGatewayIntranetLinkedVpc",
+            "title": "创建私有网关内网访问端点",
+            "desc": "创建私有网关内网访问端点。"
+          },
+          {
+            "api": "ListGatewayIntranetLinkedVpc",
+            "title": "查看私有网关内网访问端点列表",
+            "desc": "查看私有网关内网访问端点列表。"
+          },
+          {
+            "api": "ListGatewayIntranetSupportedZone",
+            "title": "查询私有网关内网支持可用区",
+            "desc": "获取网关内网支持的可用区"
+          },
+          {
+            "api": "DeleteGatewayIntranetLinkedVpc",
+            "title": "删除私有网关内网访问端点",
+            "desc": "删除私有网关内网访问端点。"
+          },
+          {
+            "api": "DeleteGateway",
+            "title": "删除私有网关",
+            "desc": "删除私有网关。"
+          },
+          {
+            "api": "ListGatewayIntranetLinkedVpcPeer",
+            "title": "查询对等专有网络列表",
+            "desc": "获取网关内网访问端点跨 VPC 连接列表。"
+          },
+          {
+            "api": "CreateGatewayIntranetLinkedVpcPeer",
+            "title": "添加对等专有网络",
+            "desc": "创建网关内网访问端点跨 VPC 连接。"
+          },
+          {
+            "api": "DeleteGatewayIntranetLinkedVpcPeer",
+            "title": "删除对等专有网络",
+            "desc": "删除网关内网访问端点跨 VPC 连接。"
+          }
+        ]
+      },
+      {
+        "section": "其他",
+        "apis": [
+          {
+            "api": "DescribeRegions",
+            "title": "查询可用地域信息",
+            "desc": "查询可用的地域信息"
+          },
+          {
+            "api": "ReinstallTenantAddon",
+            "title": "更新租户插件信息",
+            "desc": "重置租户配置。"
+          },
+          {
+            "api": "ListServiceInstanceFaultInjectionInfo",
+            "title": "列举已注入故障信息",
+            "desc": "获取故障注入信息"
+          },
+          {
+            "api": "CreateFaultInjection",
+            "title": "创建故障注入",
+            "desc": "创建故障注入任务。"
+          },
+          {
+            "api": "DeleteFaultInjection",
+            "title": "删除注入的故障",
+            "desc": "删除故障注入任务"
+          },
+          {
+            "api": "ListTenantAddons",
+            "title": "查看租户插件列表",
+            "desc": "查看租户插件列表。"
+          },
+          {
+            "api": "ScaleService",
+            "title": "伸缩服务",
+            "desc": "伸缩服务"
+          }
+        ]
+      }
+    ]
+  }
+}

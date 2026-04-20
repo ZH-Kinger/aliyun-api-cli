@@ -1,0 +1,131 @@
+{
+  "docDetailData": {
+    "storeData": {
+      "alias": "/pai/product-overview/what-is-machine-learning-platform-for-ai/",
+      "nodeId": null,
+      "data": {
+        "lastModifiedTime": 1764569881000,
+        "keywords": "了解PAI产品,评估PAI平台,PAI产品介绍,PAI功能概览",
+        "docTitle": "什么是人工智能平台PAI",
+        "language": "zh",
+        "seoTitle": "人工智能模型全链路研发-人工智能平台 PAI-阿里云",
+        "title": "什么是人工智能平台PAI",
+        "content": "<div lang=\"zh\" class=\"icms-help-docs-content\">\n<main id=\"concept-1822926\"><div data-tag=\"conbody\" id=\"conbody-nm8-ll1-vx7\" class=\"conbody\"><section id=\"322145820b5bc\" props=\"china\" data-cond-props=\"china\" class=\"section\"><h2 id=\"631b2210a30dd\">前置概念</h2><p id=\"c309e83a0eyw3\">阅读本文前，可以按需了解基础概念：<a href=\"https://www.aliyun.com/getting-started/what-is/what-is-ai\" id=\"efcb8b1234vq4\" title=\"\" class=\"xref\">什么是人工智能（AI）？</a></p></section><section data-tag=\"section\" id=\"section-d8a-q1n-mni\" data-type=\"section\" class=\"section\"><h2 data-tag=\"title\" id=\"title-kl4-kvk-v5c\" class=\"title\">平台简介</h2><p id=\"366e103578mhw\">人工智能平台<span class=\"help-letter-space\"></span>PAI（Platform of Artificial Intelligence）是阿里云提供的一站式<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>研发平台，为您提供数据标注、模型开发、模型训练、模型部署的<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>全链路研发服务，其包含如下核心功能模块：</p><table id=\"80b60311d91p2\" tablewidth=\"987\" tablecolswidth=\"172 456 196 163\" autofit=\"false\" class=\"table\"><colgroup colwidth=\"0.7*\" style=\"width:17.43%\"></colgroup><colgroup colwidth=\"1.85*\" style=\"width:46.20%\"></colgroup><colgroup colwidth=\"0.8*\" style=\"width:19.86%\"></colgroup><colgroup colwidth=\"0.66*\" style=\"width:16.51%\"></colgroup><tbody class=\"tbody\"><tr id=\"52c7c6cf92lot\"><td id=\"85f37835f92g9\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p id=\"3dcd4395b7g57\"><b>核心功能模块</b></p></td><td id=\"68bb9ec1cc5n5\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p id=\"f53c061c47bhv\"><b>功能描述</b></p></td><td id=\"5da6496542uct\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p id=\"d744423e1974v\"><b>使用场景</b></p></td><td id=\"3dc039c24eidq\" rowspan=\"1\" style=\"background-color:#e5e5e5\" colspan=\"1\"><p id=\"ef0cf18077j6h\"><b>快速入门</b></p></td></tr><tr id=\"167023f958hdr\"><td id=\"96237d9c8310q\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"5ee16ae9f2ygs\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/itag\" id=\"940c94591euds\" title=\"\" class=\"xref\">数据标注（iTAG）</a></p></td><td id=\"4a5eb6d841s86\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"bcebe7195aavw\">支持图像、文本、视频等不同类型数据标注，同时提供全托管的数据标注外包服务。</p></td><td id=\"bfd495fb1a7n1\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"ed9e237bdd7bb\">数据打标</p></td><td id=\"9834508f8d9xx\" rowspan=\"1\" colspan=\"1\"><p jc=\"left\" id=\"46b6b96e9522q\" style=\"text-align:left\">-</p></td></tr><tr id=\"ae6fa91942wlw\"><td id=\"b553838345jcb\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"ea4f5cd5fblf4\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/dsw-overview\" id=\"d32b59e11d8br\" title=\"\" class=\"xref\">交互式建模（DSW）</a></p></td><td id=\"0286530b4ddy8\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"3787ef80db5ai\">提供云端<span class=\"help-letter-space\"></span>IDE<span class=\"help-letter-space\"></span>的<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>开发环境（开发机），熟悉<span class=\"help-letter-space\"></span>Notebook/VSCode<span class=\"help-letter-space\"></span>的用户，可以快速开始模型开发。</p></td><td id=\"3563a68787gwq\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"2f01859c07sqv\">AI<span class=\"help-letter-space\"></span>模型开发</p></td><td id=\"2e2dc76705pll\" rowspan=\"1\" colspan=\"1\"><p id=\"e3e8de5e87cbu\"><a href=\"https://help.aliyun.com/zh/pai/getting-started/dsw-quickstart\" id=\"928ef0702aw60\" title=\"\" class=\"xref\">DSW 快速入门</a></p></td></tr><tr id=\"dac05b0daf9nq\"><td id=\"34ad5a4fe001g\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"a9c8562df66xo\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/machine-learning-designer-overview\" id=\"cd8e3ef5da6kv\" title=\"\" class=\"xref\">可视化建模（Designer）</a></p></td><td id=\"bdcee40183eed\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"a6c7fdc954zxt\">内置<span class=\"help-letter-space\"></span>140+成熟算法组件，通过拖拽方式低代码、可视化的建模。</p></td><td id=\"47bfb89966pph\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"9359a89844vey\">大数据+AI<span class=\"help-letter-space\"></span>模型开发</p></td><td id=\"8a4e2a48cayv2\" rowspan=\"1\" colspan=\"1\"><p id=\"bc8c43670am0o\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/overview-14/\" id=\"c6701a93c8vn0\" title=\"\" class=\"xref\">Designer 快速入门</a></p></td></tr><tr id=\"aa01fe92ff7ht\"><td id=\"c66b9c0eaetrf\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"46d3d751c9m1b\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/what-is-dlc\" id=\"916a557ed652j\" title=\"\" class=\"xref\">分布式训练（DLC）</a></p></td><td id=\"dfc922c360ytz\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"1e84dbd7279np\">可以快速创建分布式或单机训练任务，省去手动购买机器和配置运行环境的步骤，与本地执行训练脚本的习惯保持一致。</p></td><td id=\"829c3fd856159\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"7e303cfdff6wa\">分布式模型训练</p></td><td id=\"b9da01331bu5n\" rowspan=\"1\" colspan=\"1\"><p id=\"bfec510cc1s4i\"><a href=\"https://help.aliyun.com/zh/pai/getting-started/distributed-training-dlc-quickstart\" id=\"d8b69a09c9gir\" title=\"\" class=\"xref\">DLC 快速入门</a></p></td></tr><tr id=\"ff5cad2877mbn\"><td id=\"a2e8ba41ebsuu\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"b12c4d994b78g\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/overview-2\" id=\"e25591fea3a5x\" title=\"\" class=\"xref\">模型在线服务（EAS）</a></p></td><td id=\"5bdac48627uux\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"e055cfec1e9sd\">只需简单配置，即可将训练好的模型部署为在线推理服务。</p></td><td id=\"8d0caa1e06g85\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"b7f50b4070cl9\">将模型部署为服务接口</p></td><td id=\"786e631f2cgcy\" rowspan=\"1\" colspan=\"1\"><p id=\"4286b3942d2il\"><a href=\"https://help.aliyun.com/zh/pai/getting-started/eas-quick-start\" id=\"78ade1580c7uv\" title=\"\" class=\"xref\">EAS 快速入门</a></p></td></tr><tr id=\"2781e9388eif9\"><td id=\"354b123a56ghu\" rowspan=\"1\" colspan=\"1\"><p id=\"b07a17f971k6f\"><a href=\"https://help.aliyun.com/zh/pai/user-guide/model-gallery/#7be041f9926ng\" id=\"5b92680a919sx\" title=\"\" class=\"xref\">Model Gallery</a></p></td><td id=\"2be7e4e9af4qs\" rowspan=\"1\" colspan=\"1\"><p id=\"c2ed2e081b6sr\">封装了<span class=\"help-letter-space\"></span>DLC<span class=\"help-letter-space\"></span>和<span class=\"help-letter-space\"></span>EAS，帮助您零代码，高效快捷地训练和部署开源大模型。</p></td><td id=\"db5aaf848di5w\" rowspan=\"1\" colspan=\"1\"><p id=\"c4e79a5850xn3\">零代码训练、部署开源模型</p></td><td id=\"2a2abc7800fos\" rowspan=\"1\" colspan=\"1\"><p id=\"cabadc53c4esp\"><a href=\"https://help.aliyun.com/zh/pai/getting-started/model-gallery-quick-start\" id=\"688f1e7ab6taq\" title=\"\" class=\"xref\">Model Gallery 快速入门</a></p></td></tr></tbody></table><blockquote id=\"88f423c1c3hsv\"><b>单击功能模块名称链接，了解模块更多功能特性。</b></blockquote><section id=\"e48982e46c5sa\" props=\"china\" data-cond-props=\"china\" class=\"section\"><video id=\"3ec4ad37efhrc\" data-tag=\"video\" src=\"https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20240731/rrcdlk/d4ac71a23a2ae2f4_mp4_376985351549_mp4_264_hd_taobao.mp4\" controls=\"\" class=\"video\" poster=\"https://img.alicdn.com/imgextra/i1/O1CN016UJXJm1Exws0KRfi2_!!6000000000419-0-tps-1204-677.jpg\" title=\"什么是人工智能平台PAI\" alt=\"什么是人工智能平台PAI\"></video></section></section><div id=\"p-wc1-p51-zlp\" data-tag=\"p\" class=\"p\"><h2 id=\"21ea7361ff1vx\"><b>产品优势</b></h2><table id=\"50107055c6evu\" tablewidth=\"100\" tablecolswidth=\"25 25 25 25\" autofit=\"true\" class=\"table\"><colgroup colwidth=\"1*\" style=\"width:25.00%\"></colgroup><colgroup colwidth=\"1*\" style=\"width:25.00%\"></colgroup><colgroup colwidth=\"1*\" style=\"width:25.00%\"></colgroup><colgroup colwidth=\"1*\" style=\"width:25.00%\"></colgroup><tbody class=\"tbody\"><tr id=\"51afd617f2rx9\"><td id=\"2c5ede21b9jyi\" rowspan=\"1\" style=\"vertical-align:top\" colspan=\"1\"><p id=\"a3c17410b3s3n\"><b>支持<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>研发全链路</b></p><ul id=\"0a5c37b4f0ks5\"><li id=\"c58d187f35d2s\"><p jc=\"justify\" id=\"f6aa1014e9my5\" style=\"text-align:justify\">支持数据标注、模型开发、模型训练、模型优化、模型部署以及<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>运维管控，是一站式<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>平台。</p></li><li id=\"a5994f0f7ei3h\"><p jc=\"justify\" id=\"7e3ed91fb5m25\" style=\"text-align:justify\">拥有<span class=\"help-letter-space\"></span>140+种优化的内置算法组件。</p></li><li id=\"561b82e987dgg\"><p jc=\"justify\" id=\"77d66d9f0a7sc\" style=\"text-align:justify\">提供多种模式、大数据引擎深度结合、多框架兼容、自定义镜像等核心能力。</p></li></ul></td><td id=\"ecb5af265ajs5\" rowspan=\"1\" style=\"vertical-align:top\" colspan=\"1\"><p id=\"30b010996eorf\"><b>支持多种开源框架</b></p><ul id=\"576804bb87sqn\"><li data-tag=\"li\" id=\"7127979fd9hcf\" class=\"li\"><p jc=\"justify\" id=\"ec4f419f58cj8\" style=\"text-align:justify\">流式计算框架<span class=\"help-letter-space\"></span>Flink。</p></li><li data-tag=\"li\" id=\"f2a9aca4dc8ed\" class=\"li\"><p jc=\"left\" id=\"b298e2d6bbenf\" style=\"text-align:left\">基于开源版本深度优化的深度学习框架<span class=\"help-letter-space\"></span>TensorFlow、PyTorch、Megatron<span class=\"help-letter-space\"></span>和<span class=\"help-letter-space\"></span>DeepSpeed。</p></li><li data-tag=\"li\" id=\"3e9afa9b7dpen\" class=\"li\"><p jc=\"left\" id=\"391d9cc256hmb\" style=\"text-align:left\">Spark、PySpark、MapReduce<span class=\"help-letter-space\"></span>等业内主流开源框架。</p></li></ul></td><td id=\"18d218069048p\" rowspan=\"1\" style=\"vertical-align:top\" colspan=\"1\"><p id=\"aa8fe02b3fpnz\"><b>业内领先的<span class=\"help-letter-space\"></span>AI<span class=\"help-letter-space\"></span>优化</b></p><ul id=\"4651e7e85dv83\"><li id=\"d662fb25b4mc6\"><p id=\"82a752a354ig2\">高性能的训练框架，稀疏训练场景，支持数十亿到数百亿的稀疏特征规模，数百亿到数千亿的样本规模，上千<span class=\"help-letter-space\"></span>worker<span class=\"help-letter-space\"></span>的分布式增量训练。</p></li><li id=\"62925f6bf066y\"><p id=\"65e23c761eqhd\">主流框架模型加速，使用<span class=\"help-letter-space\"></span>PAI Blade<span class=\"help-letter-space\"></span>提升<span class=\"help-letter-space\"></span>RestNet50、Transformer+LM<span class=\"help-letter-space\"></span>等众多主流模型加速比。</p></li></ul></td><td id=\"c51be257e1s3a\" rowspan=\"1\" style=\"vertical-align:top\" colspan=\"1\"><p id=\"901a5e32edzlk\"><b>多样的产品输出方式</b></p><ul id=\"00fbdb5f8a7ep\"><li id=\"0698447431kvk\"><p id=\"fac12f4300t8t\">公共云支持全托管、半托管。</p></li><li id=\"6de5e21ea6cg4\"><p id=\"1a300a1eadyks\">支持<span class=\"help-letter-space\"></span>AI 高性能计算集群和轻量化输出产品形态。</p></li><li id=\"0d5b49601agxy\"><p id=\"7add5a778frc0\">支持<span class=\"help-letter-space\"></span>DataWorks<span class=\"help-letter-space\"></span>周期性调度，且调度任务区分生产环境和开发环境，从而实现数据安全隔离。</p><p id=\"7a63922b4d5qi\"></p></li></ul></td></tr></tbody></table></div><section id=\"41f2d26ce8sgh\" class=\"section\"><h2 id=\"0d06554586yaw\"><b>计费说明</b></h2><table id=\"fb09b0188a5e3\" tablewidth=\"100\" tablecolswidth=\"12.37 26.2 43.28 18.150000000000006\" autofit=\"true\" class=\"table\"><colgroup colwidth=\"0.49*\" style=\"width:12.37%\"></colgroup><colgroup colwidth=\"1.05*\" style=\"width:26.20%\"></colgroup><colgroup colwidth=\"1.73*\" style=\"width:43.28%\"></colgroup><colgroup colwidth=\"0.73*\" style=\"width:18.15%\"></colgroup><tbody class=\"tbody\"><tr id=\"cb3144cc6565r\"><td id=\"d172bbddc70y3\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"e054003ad4sy3\" style=\"text-align:left\"><b>计费方式</b></p></td><td id=\"460782d7a6rbx\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"d021e9fa5604m\" style=\"text-align:left\"><b>说明</b></p></td><td id=\"ee5914c18dnkm\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p id=\"cec451fb75ze3\"><b>适用场景</b></p></td><td id=\"5ad4764ea4117\" rowspan=\"1\" style=\"background-color:#e5e5e5;vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"0241bc5a87cfa\" style=\"text-align:left\"><b>涉及功能模块</b></p></td></tr><tr id=\"46a0f35999hqb\"><td id=\"74262e1e6bfjx\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"8bb81bfd5cnv6\" style=\"text-align:left\">按量计费</p></td><td id=\"ad3e42282cgte\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"ce2117d36fzgq\" style=\"text-align:left\">先使用后付费，按照实际用量计费。</p></td><td id=\"a86d7c9d90nia\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"e5b2021f711na\">适用于短期或不确定的工作负载，如：测试环境、突发性需求或者初期阶段的项目。</p></td><td id=\"f438cc8b32ii0\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"ac06ab1364qwi\" style=\"text-align:left\">Designer、DSW、DLC、EAS</p></td></tr><tr id=\"36a7fb4bado17\"><td id=\"e9551dca4frco\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"887c0e1aa5f47\" style=\"text-align:left\">包年包月</p></td><td id=\"b8fb15c13bfga\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"6854a0b8e06ww\" style=\"text-align:left\">预付费方式，包年包月购买。</p></td><td id=\"325d49e77c44u\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"924d73227cc9i\">适用于长期、稳定的工作负载。您可以预付一定时间（如一月、一年等）的费用，可以享受比按量付费更低的价格。</p></td><td id=\"01ba6e191efwy\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"6664ad8015yzo\" style=\"text-align:left\">DSW、DLC、EAS</p></td></tr><tr id=\"34fe8f6739xj6\"><td id=\"8aa8b84e16pzq\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"a46d61f671ayg\" style=\"text-align:left\">资源包</p></td><td id=\"5defd09a55n93\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"9bde3101a7p41\" style=\"text-align:left\">预付费方式，购买特定资源的配额包。</p></td><td id=\"22538fea2eorj\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"9f8ccbff01j4d\">适用于需要大批量使用某些特定资源的场景。您可以购买特定资源的配额包，以获得更优惠的价格。</p></td><td id=\"5a18f6a68bek6\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"cf278e8005v2y\" style=\"text-align:left\">DSW</p></td></tr><tr id=\"03f4ffb713e1c\"><td id=\"3c7d8fcb85u7y\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"d46ef45bebrc6\" style=\"text-align:left\">节省计划</p></td><td id=\"1fba8606e7dss\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"24b441ee364g3\" style=\"text-align:left\">预付费方式，购买特定的折扣权益计划。</p></td><td id=\"ca3566c392nhp\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"31f4a7d012g6s\">您需要承诺在一定时间内消费一定的金额，来换取较低的按量付费折扣。</p></td><td id=\"58056706b1cgw\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"5b81bc68f2cn3\" style=\"text-align:left\">DSW、EAS</p></td></tr><tr id=\"c4ce6505ae2q8\"><td id=\"3baaa9ece8e9s\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"b807c64e0e3vo\" style=\"text-align:left\">按推理时长计费</p></td><td id=\"6dd90b6e2ezy8\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"fde6bd6c71yqx\" style=\"text-align:left\">先使用后付费，仅在服务调用时根据实际推理时长计费（服务部署免费），并根据服务请求量自动弹性伸缩。</p></td><td id=\"a5db199ac2n7o\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p id=\"1622cc88ffxaa\">适用于需要不定量的推理任务（部署<span class=\"help-letter-space\"></span>Serverless<span class=\"help-letter-space\"></span>版服务），可以有效应对高并发请求和动态负载。</p></td><td id=\"e3f737840byuu\" rowspan=\"1\" style=\"vertical-align:middle\" colspan=\"1\"><p jc=\"left\" id=\"3f433fec22s39\" style=\"text-align:left\">EAS</p></td></tr></tbody></table></section><section id=\"2ab5815d8749i\" class=\"section\"><h2 id=\"d32477cdbduoe\"><b>新用户使用指引</b></h2><p id=\"b4d1fecb82jnm\">如果您是新用户，可以参考<a href=\"https://help.aliyun.com/zh/pai/getting-started/getting-started#7de0dccce528a\" id=\"a1755953e33sr\" title=\"\" class=\"xref\">新用户使用指引</a>开始使用<span class=\"help-letter-space\"></span>PAI。</p></section><section id=\"6bb8dcdf13wuv\" class=\"section\"><h2 id=\"af81b66a3bax6\"><b>场景案例</b></h2><ul id=\"3545af1172sqq\"><li id=\"6d9b219418ts4\"><p id=\"7f77e1189b1r5\"><b>大��型部署微调：</b><a href=\"https://help.aliyun.com/zh/pai/use-cases/deploy-llm-in-eas\" id=\"d76e0c38b0xrt\" title=\"\" class=\"xref\">5<span class=\"help-letter-space\"></span>分钟使用<span class=\"help-letter-space\"></span>EAS<span class=\"help-letter-space\"></span>一键部署<span class=\"help-letter-space\"></span>LLM<span class=\"help-letter-space\"></span>大语言模型应用</a>｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/one-click-deploy-deepseek#28583ac953ywb\" id=\"e93e94e6d708o\" title=\"\" class=\"xref\">一键部署<span class=\"help-letter-space\"></span>DeepSeek-V3、DeepSeek-R1<span class=\"help-letter-space\"></span>模型</a>｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/deploy-fine-tune-and-evaluate-qwen3-in-quickstart/\" id=\"ed8a430d8emhk\" title=\"\" class=\"xref\">Qwen3<span class=\"help-letter-space\"></span>系列模型部署、微调、评测</a><span data-tag=\"ph\" id=\"08c0a4d99d5pz\" props=\"china\" data-cond-props=\"china\" class=\"ph\">｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/fine-tune-a-llama-3-model-with-llama-factory\" id=\"a7926411aeo7h\" title=\"\" class=\"xref\">使用<span class=\"help-letter-space\"></span>LLaMA Factory<span class=\"help-letter-space\"></span>微调<span class=\"help-letter-space\"></span>LlaMA 3<span class=\"help-letter-space\"></span>模型</a></span>。</p></li><li id=\"9c9f8ccd41ln0\"><p id=\"00cab06c901dz\"><b>AIGC：</b><a href=\"https://help.aliyun.com/zh/pai/user-guide/ai-painting-sdwebui-deployment\" id=\"60ebfd6a7clv2\" title=\"\" class=\"xref\">AI<span class=\"help-letter-space\"></span>绘画-SDWebUI<span class=\"help-letter-space\"></span>部署</a><span data-tag=\"ph\" id=\"414d815ec7733\" props=\"china\" data-cond-props=\"china\" class=\"ph\">｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/manually-deploy-the-stable-diffusion-webui-service\" id=\"471fd04ca5j84\" title=\"\" class=\"xref\">手动部署<span class=\"help-letter-space\"></span>Stable Diffusion WebUI<span class=\"help-letter-space\"></span>服务</a></span>｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/video-generation-solutions\" id=\"d563314f83cq4\" title=\"\" class=\"xref\">使用<span class=\"help-letter-space\"></span>EasyAnimate<span class=\"help-letter-space\"></span>生成高清长视频</a>｜<a href=\"https://help.aliyun.com/zh/pai/user-guide/use-comfyui-to-deploy-an-ai-video-generation-model-service/#e6de7b7217ifw\" id=\"db97c5569fzvd\" title=\"\" class=\"xref\">AI<span class=\"help-letter-space\"></span>视频生成-ComfyUI<span class=\"help-letter-space\"></span>部署</a><span data-tag=\"ph\" id=\"aee6427508p9o\" props=\"china\" data-cond-props=\"china\" class=\"ph\">｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/cosyvoice2-0/\" id=\"1c15cd34e437u\" title=\"\" class=\"xref\">CosyVoice 2.0<span class=\"help-letter-space\"></span>语音合成</a></span>。</p></li><li id=\"45fa27242el6x\"><p id=\"a7c88a8091bee\"><b>检索增强生成 RAG：</b><a href=\"https://help.aliyun.com/zh/pai/use-cases/deploy-a-rag-based-dialogue-system\" id=\"ff164d06e07ge\" title=\"\" class=\"xref\">大模型<span class=\"help-letter-space\"></span>RAG<span class=\"help-letter-space\"></span>对话系统（v0.3.x）</a>｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/development-of-rag-application-flow\" id=\"0023163f7f5t5\" title=\"\" class=\"xref\">搭建<span class=\"help-letter-space\"></span>DeepSeek+RAG<span class=\"help-letter-space\"></span>在金融和医疗领域的问答应用流</a><span data-tag=\"ph\" id=\"1b6908425cjkb\" props=\"china\" data-cond-props=\"china\" class=\"ph\">｜<a href=\"https://help.aliyun.com/zh/pai/use-cases/build-multimodal-rag\" id=\"ed966f8510f2q\" title=\"\" class=\"xref\">构建多模态<span class=\"help-letter-space\"></span>RAG</a></span>。</p></li></ul></section><section id=\"5adfd06d56hjx\" props=\"china\" data-cond-props=\"china\" class=\"section\"><h2 id=\"6efb6c3fbdz6d\"><b>常见问题</b></h2><section id=\"1b4ddfb73dcjn\" class=\"section\"><h3 id=\"e421733b7cnhw\"><b>Q：如何领取、使用及释放免费试用？</b></h3><p id=\"b86671b5f022j\">详情请参见<a href=\"https://help.aliyun.com/zh/pai/getting-started/free-trial-guide\" id=\"6ff66cc72040x\" title=\"\" class=\"xref\">免费试用领取、使用和释放</a>。</p></section><section id=\"9800e2599eqjp\" class=\"section\"><h3 id=\"f5f78c9059ouu\"><b>Q：DSW<span class=\"help-letter-space\"></span>实例启动或停止失败，及如何释放实例？</b></h3><p id=\"f54de9e2e1sf1\">详情请参见<span class=\"help-letter-space\"></span><a href=\"https://help.aliyun.com/zh/pai/faq-about-dsw#ea33702817uhv\" id=\"d56ee2abbehdh\" title=\"\" class=\"xref\">DSW<span class=\"help-letter-space\"></span>常见问题-实例启动和释放</a>。</p></section><section id=\"18c6f5708df66\" class=\"section\"><h3 id=\"eb9275ed3a0y2\"><b>Q：EAS<span class=\"help-letter-space\"></span>服务为什么调用失败？</b></h3><p id=\"6bf84eca1fu3i\">详情请参见<span class=\"help-letter-space\"></span><a href=\"https://help.aliyun.com/zh/pai/faq-about-eas#74fddba2a2j0g\" id=\"2cabaed8ca08r\" title=\"\" class=\"xref\">EAS<span class=\"help-letter-space\"></span>常见问题-服务调用</a>。</p></section></section></div></main>\n\n</div>",
+        "path": "https://help.aliyun.com/zh/pai/product-overview/what-is-machine-learning-platform-for-ai/",
+        "productNodeVO": {
+          "emptyNode": false,
+          "level": 3,
+          "validDocument": true,
+          "headNavEnable": false,
+          "docTitle": "人工智能平台 PAI",
+          "id": 30347,
+          "title": "人工智能平台 PAI",
+          "url": "/zh/pai/"
+        },
+        "alias": "/pai/product-overview/what-is-machine-learning-platform-for-ai",
+        "showType": 1,
+        "taskStatus": "NO_TASK_AVAILABLE",
+        "website": "cn",
+        "level": 5,
+        "developerUrl": "https://developer.aliyun.com/group/pai",
+        "nodeType": 8,
+        "version": 48,
+        "url": "/zh/pai/product-overview/what-is-machine-learning-platform-for-ai/",
+        "tags": [
+          {
+            "value": "1",
+            "key": "accept",
+            "desc": "已承接"
+          },
+          {
+            "value": false,
+            "key": "autoTranslation",
+            "desc": "非自动翻译"
+          },
+          {
+            "value": 69223,
+            "key": "nodeId",
+            "desc": "文档ID"
+          }
+        ],
+        "userVO": {},
+        "recommendDocs": [],
+        "directoryPath": {
+          "children": [
+            {
+              "children": [
+                {
+                  "emptyNode": false,
+                  "level": 5,
+                  "validDocument": true,
+                  "headNavEnable": false,
+                  "docTitle": "什么是人工智能平台PAI",
+                  "id": 69223,
+                  "title": "什么是人工智能平台PAI",
+                  "url": "/zh/pai/product-overview/what-is-machine-learning-platform-for-ai/"
+                }
+              ],
+              "emptyNode": false,
+              "level": 4,
+              "validDocument": true,
+              "headNavEnable": false,
+              "docTitle": "产品简介",
+              "id": 57554,
+              "title": "产品简介",
+              "url": "/zh/pai/product-overview/"
+            }
+          ],
+          "emptyNode": false,
+          "level": 3,
+          "validDocument": true,
+          "headNavEnable": false,
+          "docTitle": "人工智能平台 PAI",
+          "id": 30347,
+          "title": "人工智能平台 PAI",
+          "url": "/zh/pai/"
+        },
+        "productUrl": "https://www.aliyun.com/product/pai",
+        "nodeId": 69223,
+        "desc": "人工智能平台PAI是阿里云推出的一站式AI研发平台，本文系统阐述了其覆盖AI研发全链路的核心功能、产品优势与应用场景，助您快速开启一站��AI应用开发之旅。"
+      },
+      "breadcrumb": [
+        {
+          "emptyNode": false,
+          "level": 3,
+          "validDocument": true,
+          "headNavEnable": false,
+          "docTitle": "人工智能平台 PAI",
+          "id": 30347,
+          "title": "人工智能平台 PAI",
+          "url": "/zh/pai/"
+        },
+        {
+          "emptyNode": false,
+          "level": 4,
+          "validDocument": true,
+          "headNavEnable": false,
+          "docTitle": "产品简介",
+          "id": 57554,
+          "title": "产品简介",
+          "url": "/zh/pai/product-overview/"
+        },
+        {
+          "emptyNode": false,
+          "level": 5,
+          "validDocument": true,
+          "headNavEnable": false,
+          "docTitle": "什么是人工智能平台PAI",
+          "id": 69223,
+          "title": "什么是人工智能平台PAI",
+          "url": "/zh/pai/product-overview/what-is-machine-learning-platform-for-ai/"
+        }
+      ],
+      "isMachineTranslation": false,
+      "isNotFound": false,
+      "helpResponseCode": 200,
+      "redirectUrl": "",
+      "helpDocVersion": 1,
+      "reloadFlag": true
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "accessibility": "PRIVATE",
+  "instanceName": "example-gpu-instance",
+  "workspaceId": 590221,
+  "resourceId": "quotai7l7gqmouqw",
+  "imageUrl": "dsw-registry-vpc.cn-hangzhou.cr.aliyuncs.com/pai/python:3.10.19-gpu-cu126-ubuntu22.04-3995b779-1764339017",
+  "priority": 5,
+  "requestedResource": {
+    "CPU": 8,
+    "GPU": 1,
+    "memory": "32GB",
+    "sharedMemory": "32GB"
+  },
+  "datasets": [
+    {
+      "uri": "oss://wuji-bucket-hangzhou.oss-cn-hangzhou-internal.aliyuncs.com/",
+      "mountPath": "/oss",
+      "mountAccess": "RW",
+      "dynamic": false
+    },
+    {
+      "uri": "bmcpfs://cpfs-00000ub3ici1dnniit2i0-000001.cn-hangzhou.cpfs.aliyuncs.com/",
+      "mountPath": "/cpfs",
+      "mountAccess": "RW",
+      "dynamic": false
+    }
+  ],
+  "userVpc": {
+    "vpcId": "vpc-bp1w4vnrtyrs76z1uyj4c",
+    "vSwitchId": "vsw-bp1fv5lj7oh7hbii0j0ae",
+    "securityGroupId": "sg-bp1hzayjxnkruu2rg26j",
+    "defaultRoute": "eth0",
+    "forwardInfos": [
+      {
+        "name": "SSH",
+        "forwardPort": "22",
+        "accessType": ["intranet", "internet"],
+        "enable": true,
+        "SSHPublicKey": "ssh-ed25519 AAAA...replace-with-your-own-key"
+      }
+    ]
+  },
+  "environmentVariables": [
+    {
+      "key": "EXAMPLE_ENV",
+      "value": "hello"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pai-sdk-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Alibaba Cloud PAI SDK test script",
+  "main": "pai-test-sdk.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@alicloud/openapi-client": "^0.4.13",
+    "@alicloud/pai-dsw20220101": "^1.4.0",
+    "@alicloud/tea-util": "^1.4.7"
+  }
+}
